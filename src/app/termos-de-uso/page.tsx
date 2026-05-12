@@ -1,0 +1,1 @@
+export default function Termos(){return <main className="container-prose py-14"><h1 className="font-serif text-4xl text-gold">Termos de Uso</h1><p className="mt-4">Ao utilizar este site, você concorda com os termos de uso e com a política de privacidade.</p></main>}

@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export function Header(){return <header className="border-b border-white/10"><nav className="container-prose flex items-center justify-between py-4"><Link href="/" className="font-serif text-xl text-gold">Caminhos da Eternidade</Link><div className="flex gap-5 text-sm"><Link href="/blog">Blog</Link><Link href="/politica-de-privacidade">Privacidade</Link><Link href="/termos-de-uso">Termos</Link></div></nav></header>}

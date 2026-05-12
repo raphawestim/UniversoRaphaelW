@@ -1,0 +1,7 @@
+import { BlogPost } from '@/types';
+
+export const blogPosts: BlogPost[] = [
+  { title: 'Por que comecei Caminhos da Eternidade', slug: 'por-que-comecei-caminhos-da-eternidade', date: '2026-05-01', description: 'Uma carta sobre origem, intenção e promessa da saga.', readTime: '4 min', content: ['Caminhos da Eternidade nasceu de uma pergunta: quem escolhe o destino quando até os deuses temem o futuro?', 'A saga é sobre legados, escolhas e o preço da verdade.', 'Os primeiros leitores terão acesso aos capítulos iniciais e aos bastidores.'] },
+  { title: 'O que é a Guilda de Edah?', slug: 'o-que-e-a-guilda-de-edah', date: '2026-05-06', description: 'Uma visão sem spoilers sobre a ordem mais influente de Edânia.', readTime: '5 min', content: ['A Guilda de Edah forma aventureiros, protege segredos antigos e mantém pactos perigosos.', 'Para Sirius, a Guilda é lar e prisão ao mesmo tempo.', 'Nas próximas semanas, vou publicar mais fragmentos do universo.'] },
+  { title: 'Atualização de progresso: escrita, revisão e próximos passos', slug: 'atualizacao-de-progresso', date: '2026-05-10', description: 'Panorama da produção do Livro 1 e do cronograma editorial.', readTime: '3 min', content: ['A escrita principal avançou, e os arcos centrais já estão definidos.', 'Entramos em revisão estrutural com foco em ritmo e tensão narrativa.', 'Também estamos trabalhando em mapa, glossário e artes conceituais.'] }
+];

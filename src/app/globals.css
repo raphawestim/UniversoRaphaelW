@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+body {
+  @apply bg-abyss text-silver antialiased;
+  background-image: radial-gradient(circle at top, rgba(58,20,37,0.3), transparent 45%), linear-gradient(to bottom, #05070d, #0b1324);
+}
+
+.container-prose { @apply mx-auto max-w-6xl px-4 sm:px-6 lg:px-8; }
+.card { @apply rounded-xl border border-white/10 bg-white/5 backdrop-blur-sm; }
+.btn-primary { @apply inline-flex items-center justify-center rounded-md bg-gold px-5 py-3 font-semibold text-abyss hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold; }
+.btn-secondary { @apply inline-flex items-center justify-center rounded-md border border-gold/50 px-5 py-3 font-semibold text-gold hover:bg-gold/10; }

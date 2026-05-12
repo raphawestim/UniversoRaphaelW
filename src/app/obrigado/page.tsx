@@ -1,0 +1,1 @@
+export default function Obrigado(){return <main className="container-prose py-20"><h1 className="font-serif text-4xl text-gold">Obrigado por atravessar os portões</h1><p className="mt-4">Seu cadastro foi recebido. Em breve você receberá novidades e capítulos gratuitos.</p></main>}

@@ -1,0 +1,1 @@
+export default function Privacidade(){return <main className="container-prose py-14"><h1 className="font-serif text-4xl text-gold">Política de Privacidade</h1><p className="mt-4">Coletamos apenas dados necessários para envio de capítulos, novidades e comunicação da saga.</p></main>}
